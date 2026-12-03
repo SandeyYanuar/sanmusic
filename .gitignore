@@ -34,3 +34,4 @@ skills-lock.json
 
 # Tangkapan layar pengembangan (memuat email dan isi koleksi pribadi)
 docs/tangkapan-layar/
+.vercel
