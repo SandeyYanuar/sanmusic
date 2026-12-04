@@ -4,6 +4,12 @@
 
 Aplikasi web untuk menyimpan koleksi MP3 dan video milik sendiri, lalu memutarnya dari HP atau laptop. Setiap pengguna hanya bisa melihat dan memutar berkas yang ia unggah sendiri.
 
+## Tangkapan layar
+
+| Halaman masuk | Unggah | Pengaturan suara |
+|---|---|---|
+| ![Halaman masuk](screenshots/masuk.jpg) | ![Halaman unggah MP3 dan video](screenshots/unggah.jpg) | ![Pengaturan suara: preset, equalizer, dan kecepatan putar](screenshots/suara.jpg) |
+
 ## Fitur
 
 - Masuk dan keluar dengan Supabase Auth; semua halaman butuh login.
